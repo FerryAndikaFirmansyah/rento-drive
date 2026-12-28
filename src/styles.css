@@ -419,7 +419,7 @@
 .hero-content {
   display: flex;
   align-items: center;
-  padding-block: 74px 96px;
+  padding-block: 74px;
 }
 
 .hero-copy {
@@ -480,8 +480,7 @@
 
 .booking-wrap {
   position: relative;
-  z-index: 4;
-  margin-top: -66px;
+  padding-top: 40px;
 }
 
 .booking-tabs {
@@ -1286,7 +1285,7 @@
   }
 
   .hero-content {
-    padding-block: 64px 93px;
+    padding-block: 64px;
   }
 
   .hero-copy h1 {
@@ -1299,7 +1298,7 @@
   }
 
   .booking-wrap {
-    margin-top: -58px;
+    padding-top: 28px;
   }
 
   .booking-tabs {
